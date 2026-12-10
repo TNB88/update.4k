@@ -1,13 +1,13 @@
 {
     "package_name":  "com.xyz.phim4k",
     "version_name":  "2.8.2",
-    "version_code":  96,
-    "download_url":  "https://github.com/TNB88/update.4k/releases/download/phim4k-mobile-v2.8.2-96/Phim4K.mobile.2.8.2_Film4K_v96.apk",
+    "version_code":  97,
+    "download_url":  "https://github.com/TNB88/update.4k/releases/download/phim4k-mobile-v2.8.2-97/Phim4K.mobile.2.8.2_Film4K_v97.apk",
     "force_update":  false,
     "file_size":  136644255,
-    "checksum":  "BE02FAE66C3595FF1946ED6D4AD60CBFC7FBB95B6A33203418E31C4CB7A1FDD6",
+    "checksum":  "D20ACB9E9021EC2A275AC7A55DB0D9A03541BEB86F7495232E86C0166CA3236C",
     "changelog":  {
-                      "vi":  "Mobile v96: Đồng bộ thanh 5 nút ở trang Hồ sơ \u0026 Cài đặt (Khám phá | TorBox | Film4K | STREAM18+ | Hồ sơ), thêm mục Film4K chuẩn dark cinema cho điện thoại thường \u0026 máy gập, tự xoay đứng/ngang theo máy và đưa nút PHIM HAY vào trong Khám phá kế nút LÀM MỚI.",
-                      "en":  "Mobile v96: Synchronized the 5-button dark navy bottom dock across Profile and Settings, added Film4K with responsive dark cinema UI for regular and foldable phones, enabled natural portrait/landscape auto-rotation, and moved PHIM HAY inside Discover next to Refresh."
+                      "vi":  "Mobile v97: Sửa lỗi phát phim \u0026 đứng/503 trong Film4K (đua IP Fastly CDN, failover fiml4k.fun \u003c-\u003e film4k.pl, ưu tiên âm thanh Stereo AAC cho phim 4K và tăng timeout ExoPlayer lên 15s).",
+                      "en":  "Mobile v97: Fixes Film4K playback errors/freezes (Fastly POP parallel failover, fiml4k.fun \u003c-\u003e film4k.pl host fallback, Stereo AAC audio normalization for 4K streams, and 15s ExoPlayer HTTP timeouts)."
                   }
 }
