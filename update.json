@@ -1,12 +1,12 @@
 {
     "version_name":  "2.6.8-TorBox-Film4K",
-    "version_code":  160,
-    "download_url":  "https://github.com/TNB88/update.4k/releases/download/phim4k-v2.6.8-160/Phim4K_2.6.8_TiviBox_Film4K_v160.apk",
+    "version_code":  161,
+    "download_url":  "https://github.com/TNB88/update.4k/releases/download/phim4k-v2.6.8-161/Phim4K_2.6.8_TiviBox_Film4K_v161.apk",
     "force_update":  false,
     "file_size":  21101907,
-    "checksum":  "46E8AAD445511857080E5F7519668318EC44E04F51A09159D9ED43AB20579AE3",
+    "checksum":  "B26BFAE6C95A53189D14CF9AA277A8781057CF486B403F807313658DD88563F4",
     "changelog":  {
-                      "vi":  "Phim4K TV v160: sửa lỗi phát phim \u0026 đứng/503 trong Film4K (tự động chuyển nút CDN và ưu tiên âm thanh Stereo AAC); đổi nút thuyết minh thành Thuyết Minh AI, mặc định tắt mỗi khi vào phim và giữ nguyên thông số khi bật.",
-                      "en":  "Phim4K TV v160: fixes Film4K playback errors/freezes (Fastly CDN failover and Stereo AAC normalization); renames subtitle TTS to Thuyết Minh AI, defaults to OFF per session while keeping all settings when enabled."
+                      "vi":  "Phim4K TV v161: thêm domain dự phòng thứ 3 film4k.net (fiml4k.fun \u003c-\u003e film4k.net \u003c-\u003e film4k.pl), tiếp tục tối ưu phát Film4K \u0026 giữ nút Thuyết Minh AI mặc định tắt.",
+                      "en":  "Phim4K TV v161: adds film4k.net as the 3rd failover domain alongside fiml4k.fun and film4k.pl, keeping Fastly failover, Stereo AAC fix, and default-OFF Thuyết Minh AI."
                   }
 }
