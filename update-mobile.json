@@ -1,13 +1,13 @@
 {
     "package_name":  "com.xyz.phim4k",
     "version_name":  "2.8.2",
-    "version_code":  97,
-    "download_url":  "https://github.com/TNB88/update.4k/releases/download/phim4k-mobile-v2.8.2-97/Phim4K.mobile.2.8.2_Film4K_v97.apk",
+    "version_code":  98,
+    "download_url":  "https://github.com/TNB88/update.4k/releases/download/phim4k-mobile-v2.8.2-98/Phim4K.mobile.2.8.2_Film4K_v98.apk",
     "force_update":  false,
     "file_size":  136644255,
-    "checksum":  "D20ACB9E9021EC2A275AC7A55DB0D9A03541BEB86F7495232E86C0166CA3236C",
+    "checksum":  "82B65D137CCBC4A874C5918DBF6DB7718E5485C857601B1F64B4345646208CCC",
     "changelog":  {
-                      "vi":  "Mobile v97: Sửa lỗi phát phim \u0026 đứng/503 trong Film4K (đua IP Fastly CDN, failover fiml4k.fun \u003c-\u003e film4k.pl, ưu tiên âm thanh Stereo AAC cho phim 4K và tăng timeout ExoPlayer lên 15s).",
-                      "en":  "Mobile v97: Fixes Film4K playback errors/freezes (Fastly POP parallel failover, fiml4k.fun \u003c-\u003e film4k.pl host fallback, Stereo AAC audio normalization for 4K streams, and 15s ExoPlayer HTTP timeouts)."
+                      "vi":  "Mobile v98: Thêm domain dự phòng thứ 3 film4k.net (fiml4k.fun \u003c-\u003e film4k.net \u003c-\u003e film4k.pl) cho Film4K, giữ nguyên tối ưu đua IP Fastly CDN, Stereo AAC 4K và timeout ExoPlayer 15s.",
+                      "en":  "Mobile v98: Adds film4k.net as the 3rd Film4K failover domain (fiml4k.fun \u003c-\u003e film4k.net \u003c-\u003e film4k.pl) while keeping Fastly POP failover, Stereo AAC 4K normalization, and 15s ExoPlayer timeouts."
                   }
 }
