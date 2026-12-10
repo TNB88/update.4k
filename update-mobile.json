@@ -1,13 +1,13 @@
 {
     "package_name":  "com.xyz.phim4k",
     "version_name":  "2.8.2",
-    "version_code":  95,
-    "download_url":  "https://github.com/TNB88/update.4k/releases/download/phim4k-mobile-v2.8.2-95/Phim4K.mobile.2.8.2_Film4K_v95.apk",
+    "version_code":  96,
+    "download_url":  "https://github.com/TNB88/update.4k/releases/download/phim4k-mobile-v2.8.2-96/Phim4K.mobile.2.8.2_Film4K_v96.apk",
     "force_update":  false,
     "file_size":  136644255,
-    "checksum":  "DA0FE958294E5A36A787418E662F3DD106E2267E03413F5694951F64A9704B22",
+    "checksum":  "BE02FAE66C3595FF1946ED6D4AD60CBFC7FBB95B6A33203418E31C4CB7A1FDD6",
     "changelog":  {
-                      "vi":  "Mobile v95: Thêm mục Film4K ở menu ngoài với giao diện tối ưu cho điện thoại thường và điện thoại gập, tự xoay đứng/ngang theo máy, tự động tải thêm phim vô hạn và lọc chữ quảng cáo phụ đề. Đưa nút PHIM HAY vào trong Khám phá kế nút LÀM MỚI.",
-                      "en":  "Mobile v95: Added Film4K in the bottom dock with responsive dark cinema UI for regular and foldable phones, automatic portrait/landscape rotation, infinite auto-load, and clean subtitles. Moved PHIM HAY inside Discover next to Refresh."
+                      "vi":  "Mobile v96: Đồng bộ thanh 5 nút ở trang Hồ sơ \u0026 Cài đặt (Khám phá | TorBox | Film4K | STREAM18+ | Hồ sơ), thêm mục Film4K chuẩn dark cinema cho điện thoại thường \u0026 máy gập, tự xoay đứng/ngang theo máy và đưa nút PHIM HAY vào trong Khám phá kế nút LÀM MỚI.",
+                      "en":  "Mobile v96: Synchronized the 5-button dark navy bottom dock across Profile and Settings, added Film4K with responsive dark cinema UI for regular and foldable phones, enabled natural portrait/landscape auto-rotation, and moved PHIM HAY inside Discover next to Refresh."
                   }
 }
