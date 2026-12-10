@@ -1,12 +1,12 @@
 {
-  "version_name": "2.6.8-TorBox-Film4K",
-  "version_code": 156,
-  "download_url": "https://github.com/TNB88/update.4k/releases/download/phim4k-v2.6.8-156/Phim4K_2.6.8_TiviBox_Film4K_v156.apk",
-  "force_update": false,
-  "file_size": 21089619,
-  "checksum": "3905BB07B43424EB566A59EA53B175F65788DB19EFAED839C10998BE232DADB2",
-  "changelog": {
-    "vi": "Phim4K TV v156: mở Film4K ngay từ menu, sửa lỗi văng về Home. Giao diện mới cho TV, có lọc thể loại và hiển thị độ phân giải, điểm, phụ đề, thuyết minh và số tập trên poster.",
-    "en": "Phim4K TV v156: opens Film4K directly from the menu and fixes the crash to Home. New TV layout, genre filters, and poster labels for quality, ratings, subtitles, dubbing, and episode counts."
-  }
+    "version_name":  "2.6.8-TorBox-Film4K",
+    "version_code":  160,
+    "download_url":  "https://github.com/TNB88/update.4k/releases/download/phim4k-v2.6.8-160/Phim4K_2.6.8_TiviBox_Film4K_v160.apk",
+    "force_update":  false,
+    "file_size":  21101907,
+    "checksum":  "46E8AAD445511857080E5F7519668318EC44E04F51A09159D9ED43AB20579AE3",
+    "changelog":  {
+                      "vi":  "Phim4K TV v160: sửa lỗi phát phim \u0026 đứng/503 trong Film4K (tự động chuyển nút CDN và ưu tiên âm thanh Stereo AAC); đổi nút thuyết minh thành Thuyết Minh AI, mặc định tắt mỗi khi vào phim và giữ nguyên thông số khi bật.",
+                      "en":  "Phim4K TV v160: fixes Film4K playback errors/freezes (Fastly CDN failover and Stereo AAC normalization); renames subtitle TTS to Thuyết Minh AI, defaults to OFF per session while keeping all settings when enabled."
+                  }
 }
