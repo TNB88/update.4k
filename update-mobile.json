@@ -1,13 +1,13 @@
 {
-  "package_name": "com.xyz.phim4k",
-  "version_name": "2.8.2",
-  "version_code": 94,
-  "download_url": "https://github.com/TNB88/update.4k/releases/download/phim4k-mobile-v2.8.2-94/Phim4K.mobile.2.8.2_ProfileSettings_v94.apk",
-  "force_update": false,
-  "file_size": 136611487,
-  "checksum": "11D726E3D7694D2FBBA4344AA7C029BDCA7C74811E632376D6AF3F9FA34C29F2",
-  "changelog": {
-    "en": "Mobile v94 keeps the TorBox settings row visible in Profile, preserves explicit profile navigation during startup and recreation, and retains the existing providers, accounts and updater.",
-    "vi": "Mobile v94: Sửa nút Cài đặt TorBox trong Hồ sơ tự ẩn sau vài giây. Giữ nút khi giao diện tải lại, sửa mở lại Hồ sơ sau Back và chặn luồng khởi động tự nhảy sang Khám phá. Giữ nguyên tài khoản, API key, nguồn phim và bộ cập nhật của v93."
-  }
+    "package_name":  "com.xyz.phim4k",
+    "version_name":  "2.8.2",
+    "version_code":  95,
+    "download_url":  "https://github.com/TNB88/update.4k/releases/download/phim4k-mobile-v2.8.2-95/Phim4K.mobile.2.8.2_Film4K_v95.apk",
+    "force_update":  false,
+    "file_size":  136644255,
+    "checksum":  "DA0FE958294E5A36A787418E662F3DD106E2267E03413F5694951F64A9704B22",
+    "changelog":  {
+                      "vi":  "Mobile v95: Thêm mục Film4K ở menu ngoài với giao diện tối ưu cho điện thoại thường và điện thoại gập, tự xoay đứng/ngang theo máy, tự động tải thêm phim vô hạn và lọc chữ quảng cáo phụ đề. Đưa nút PHIM HAY vào trong Khám phá kế nút LÀM MỚI.",
+                      "en":  "Mobile v95: Added Film4K in the bottom dock with responsive dark cinema UI for regular and foldable phones, automatic portrait/landscape rotation, infinite auto-load, and clean subtitles. Moved PHIM HAY inside Discover next to Refresh."
+                  }
 }
