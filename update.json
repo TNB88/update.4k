@@ -6,7 +6,7 @@
   "file_size": 21085523,
   "checksum": "BB40920D4A9788AC0A17B4A5B3B563A7D09B26BF96E71D12E7CB03FF85982387",
   "changelog": {
-    "vi": "Phim4K TV v163 sửa lỗi không phát được phim và lỗi khi tua trong mục Film4K. Galaxy Box tự tìm và bật phụ đề tiếng Việt cho phim lẻ và phim bộ theo mùa, tập. Giữ dữ liệu và kích hoạt khi cài đè.",
+    "vi": "Phim4K TV v163 sửa lỗi không phát được phim4k - Nếu không update tự động được thì vào downloaer nhập mã có này vào 5126268.",
     "en": "Phim4K TV v163 fixes playback and seeking in Film4K. Galaxy Box now finds and enables Vietnamese subtitles automatically for movies and TV episodes. Updating preserves app data and activation."
   }
 }
