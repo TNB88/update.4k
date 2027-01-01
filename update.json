@@ -1,12 +1,12 @@
 {
   "version_name": "2.6.8-TorBox-Film4K",
-  "version_code": 163,
-  "download_url": "https://github.com/TNB88/update.4k/releases/download/phim4k-v2.6.8-163/Phim4K_2.6.8_TiviBox_Film4K_GalaxyAutoVietSub_v163.apk",
+  "version_code": 165,
+  "download_url": "https://github.com/TNB88/update.4k/releases/download/phim4k-v2.6.8-165/Phim4K_2.6.8_TiviBox_GiaoDienCu_v165.apk",
   "force_update": false,
   "file_size": 21085523,
-  "checksum": "BB40920D4A9788AC0A17B4A5B3B563A7D09B26BF96E71D12E7CB03FF85982387",
+  "checksum": "4ECCEE7D995B1E55DD06A3F1C284ACCE83515560DD1051BB2872E2677042EBDB",
   "changelog": {
-    "vi": "Phim4K TV v163 sửa lỗi không phát được phim4k - Nếu không update tự động được thì vào downloaer nhập mã có này vào 5126268.",
-    "en": "Phim4K TV v163 fixes playback and seeking in Film4K. Galaxy Box now finds and enables Vietnamese subtitles automatically for movies and TV episodes. Updating preserves app data and activation."
+    "vi": "Phim4K TV v165 mở trực tiếp trang Khám phá với giao diện cũ, menu bên trái và các hàng poster. TorBox, Film4K và Galaxy Box mở từ các danh mục quen thuộc. Bỏ phụ thuộc vào máy chủ api.phim4k.space khi khởi động. Có thể cài đè để giữ kích hoạt và dữ liệu.",
+    "en": "Phim4K TV v165 restores the original Discover screen, sidebar and poster rows. TorBox, Film4K and Galaxy Box are available from their usual entries. The app starts without the retired api.phim4k.space backend. Updating in place preserves activation and data."
   }
 }
